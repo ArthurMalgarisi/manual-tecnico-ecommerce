@@ -975,6 +975,7 @@ Em caso de dúvidas técnicas ou problemas:
 
 ---
 
+<!--
 ## 📷 Lista de Screenshots Necessários
 
 Para completar este manual, tire screenshots das seguintes telas e salve com os nomes indicados:
@@ -1050,6 +1051,7 @@ Para completar este manual, tire screenshots das seguintes telas e salve com os 
 | `46-log-atividades.png` | `/admin/activity-log` |
 
 ---
+-->
 
 **Versão do Manual**: 1.0  
 **Última Atualização**: Janeiro 2025
