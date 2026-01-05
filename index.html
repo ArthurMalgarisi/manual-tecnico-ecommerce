@@ -1,0 +1,5058 @@
+
+<!doctype html>
+<html lang="pt" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://ArthurMalgarisi.github.io/manual-administrador/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="imagens/logo.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>Manual do Administrador - E-commerce</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#manual-do-administrador-sistema-e-commerce" class="md-skip">
+          Ir para o conteúdo
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabeçalho">
+    <a href="." title="Manual do Administrador - E-commerce" class="md-header__button md-logo" aria-label="Manual do Administrador - E-commerce" data-md-component="logo">
+      
+  <img src="imagens/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Manual do Administrador - E-commerce
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Início
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Buscar" placeholder="Buscar" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Pesquisar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpar" aria-label="Limpar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando a pesquisa
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Abas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Início
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegação" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="." title="Manual do Administrador - E-commerce" class="md-nav__button md-logo" aria-label="Manual do Administrador - E-commerce" data-md-component="logo">
+      
+  <img src="imagens/logo.png" alt="logo">
+
+    </a>
+    Manual do Administrador - E-commerce
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Início
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="." class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Início
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#indice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📑 Índice
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acesso-ao-painel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔐 Acesso ao Painel
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔐 Acesso ao Painel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#login-administrativo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Login Administrativo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#primeiro-acesso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Primeiro Acesso
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📊 Dashboard
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📊 Dashboard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#metricas-principais" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Métricas Principais
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#graficos-disponiveis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gráficos Disponíveis
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gestao-de-produtos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📦 Gestão de Produtos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📦 Gestão de Produtos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-produtos-lista-de-produtos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Produtos &gt; Lista de Produtos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Produtos &gt; Lista de Produtos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#listagem-de-produtos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Listagem de Produtos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cadastrar-novo-produto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cadastrar Novo Produto
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variacoes-de-produto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variações de Produto
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#produto-digital" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Produto Digital
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#produto-para-assinatura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Produto para Assinatura
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pre-venda" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pré-venda
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-produtos-categorias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Produtos &gt; Categorias
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Produtos &gt; Categorias">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#gerenciar-categorias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gerenciar Categorias
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-produtos-marcas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Produtos &gt; Marcas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Produtos &gt; Marcas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#gerenciar-marcas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gerenciar Marcas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-produtos-tipos-de-variacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Produtos &gt; Tipos de Variação
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-produtos-guias-de-tamanho" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Produtos &gt; Guias de Tamanho
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gestao-de-pedidos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🛒 Gestão de Pedidos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🛒 Gestão de Pedidos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-pedidos-lista-de-pedidos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Pedidos &gt; Lista de Pedidos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Pedidos &gt; Lista de Pedidos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#status-dos-pedidos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Status dos Pedidos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#detalhes-do-pedido" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Detalhes do Pedido
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#acoes-em-pedidos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ações em Pedidos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#filtros-disponiveis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Filtros Disponíveis
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-pedidos-devolucoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Pedidos &gt; Devoluções
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Pedidos &gt; Devoluções">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#gerenciar-solicitacoes-de-devolucao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gerenciar Solicitações de Devolução
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#chat-de-devolucao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chat de Devolução
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#status-de-devolucao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Status de Devolução
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-pedidos-transacoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Pedidos &gt; Transações
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gestao-de-clientes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        👥 Gestão de Clientes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="👥 Gestão de Clientes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-clientes-lista-de-clientes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Clientes &gt; Lista de Clientes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Clientes &gt; Lista de Clientes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#informacoes-do-cliente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Informações do Cliente
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#acoes-disponiveis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ações Disponíveis
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-clientes-avaliacoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Clientes &gt; Avaliações
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Clientes &gt; Avaliações">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#moderar-avaliacoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Moderar Avaliações
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#criterios-para-moderacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Critérios para Moderação
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-clientes-perguntas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Clientes &gt; Perguntas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Clientes &gt; Perguntas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#responder-perguntas-de-produtos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Responder Perguntas de Produtos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#marketing-e-promocoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 Marketing e Promoções
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🎯 Marketing e Promoções">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-cupons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Cupons
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Cupons">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#criar-cupom-de-desconto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Criar Cupom de Desconto
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-vendas-relampago" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Vendas Relâmpago
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Vendas Relâmpago">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#configurar-flash-sale" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configurar Flash Sale
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-kitscombos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Kits/Combos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Kits/Combos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#criar-kit-de-produtos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Criar Kit de Produtos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-banners" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Banners
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Banners">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#gerenciar-carrossel-da-home" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gerenciar Carrossel da Home
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-pop-ups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Pop-ups
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Pop-ups">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#criar-pop-up-promocional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Criar Pop-up Promocional
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-newsletter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Newsletter
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Newsletter">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#enviar-newsletter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enviar Newsletter
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#historico-de-envios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Histórico de Envios
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-programa-de-fidelidade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Programa de Fidelidade
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Programa de Fidelidade">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#configurar-pontos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configurar Pontos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-programa-de-indicacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Programa de Indicação
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Programa de Indicação">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#gerenciar-indicacoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gerenciar Indicações
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comunicacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💬 Comunicação
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="💬 Comunicação">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-atendimento-chat-ao-vivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Atendimento &gt; Chat ao Vivo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Atendimento &gt; Chat ao Vivo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#atender-clientes-em-tempo-real" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Atender Clientes em Tempo Real
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#interface-do-chat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interface do Chat
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#respostas-rapidas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Respostas Rápidas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-atendimento-historico-de-chat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Atendimento &gt; Histórico de Chat
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-atendimento-respostas-do-bot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Atendimento &gt; Respostas do Bot
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Atendimento &gt; Respostas do Bot">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#configurar-chatbot-automatico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configurar Chatbot Automático
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-atendimento-respostas-rapidas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Atendimento &gt; Respostas Rápidas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#relatorios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📈 Relatórios
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📈 Relatórios">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-relatorios-visao-geral" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Relatórios &gt; Visão Geral
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Relatórios &gt; Visão Geral">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#relatorio-de-vendas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relatório de Vendas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#relatorio-de-estoque" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relatório de Estoque
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#relatorio-de-orcamentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relatório de Orçamentos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-relatorios-exportar-dados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Relatórios &gt; Exportar Dados
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-relatorios-relatorios-agendados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Relatórios &gt; Relatórios Agendados
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#configuracoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚙️ Configurações
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="⚙️ Configurações">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-dados-da-empresa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; Dados da Empresa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; Design
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; Design">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#personalizacao-visual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Personalização Visual
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-layout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; Layout
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; Layout">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#secoes-da-home-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Seções da Home Page
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-funcionalidades" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; Funcionalidades
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; Funcionalidades">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ativardesativar-recursos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ativar/Desativar Recursos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-pagamentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; Pagamentos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; Pagamentos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#metodos-de-pagamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Métodos de Pagamento
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#integracao-mercadopago" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integração MercadoPago
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-frete" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; Frete
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; Frete">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#opcoes-de-entrega" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Opções de Entrega
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#integracao-melhor-envio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integração Melhor Envio
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-e-mails" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; E-mails
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; E-mails">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#templates-de-e-mail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Templates de E-mail
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configuracao-smtp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configuração SMTP
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-seo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; SEO
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; SEO">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#otimizacao-para-buscadores" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Otimização para Buscadores
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; APIs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; APIs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#integracoes-externas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integrações Externas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#funcionalidades-avancadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 Funcionalidades Avançadas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🚀 Funcionalidades Avançadas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#afiliados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Afiliados
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Afiliados">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-afiliados-gerenciar-afiliados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Afiliados &gt; Gerenciar Afiliados
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-afiliados-convites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Afiliados &gt; Convites
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#assinaturas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assinaturas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Assinaturas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-assinaturas-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Assinaturas &gt; Dashboard
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gerenciar-assinatura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gerenciar Assinatura
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gift-cards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gift Cards
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Gift Cards">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-gift-cards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Gift Cards
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#orcamentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Orçamentos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Orçamentos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-orcamentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Orçamentos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#paginas-personalizadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Páginas Personalizadas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Páginas Personalizadas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-conteudo-paginas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Conteúdo &gt; Páginas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blog" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blog
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Blog">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-conteudo-blog" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Conteúdo &gt; Blog
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#usuarios-administrativos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Usuários Administrativos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Usuários Administrativos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-usuarios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Usuários
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#notificacoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📱 Notificações
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📱 Notificações">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#centro-de-notificacoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Centro de Notificações
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configurar-alertas-por-e-mail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configurar Alertas por E-mail
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#seguranca" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔒 Segurança
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔒 Segurança">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#boas-praticas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Boas Práticas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#log-de-atividades" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Log de Atividades
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#perguntas-frequentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ❓ Perguntas Frequentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="❓ Perguntas Frequentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#como-atualizar-o-estoque-em-massa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Como atualizar o estoque em massa?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#como-processar-um-reembolso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Como processar um reembolso?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#como-bloquear-um-cliente-problematico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Como bloquear um cliente problemático?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#como-criar-promocoes-por-categoria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Como criar promoções por categoria?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#suporte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📞 Suporte
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lista-de-screenshots-necessarios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📷 Lista de Screenshots Necessários
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#indice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📑 Índice
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#acesso-ao-painel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔐 Acesso ao Painel
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔐 Acesso ao Painel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#login-administrativo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Login Administrativo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#primeiro-acesso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Primeiro Acesso
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📊 Dashboard
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📊 Dashboard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#metricas-principais" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Métricas Principais
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#graficos-disponiveis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gráficos Disponíveis
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gestao-de-produtos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📦 Gestão de Produtos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📦 Gestão de Produtos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-produtos-lista-de-produtos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Produtos &gt; Lista de Produtos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Produtos &gt; Lista de Produtos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#listagem-de-produtos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Listagem de Produtos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cadastrar-novo-produto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cadastrar Novo Produto
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variacoes-de-produto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variações de Produto
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#produto-digital" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Produto Digital
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#produto-para-assinatura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Produto para Assinatura
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pre-venda" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pré-venda
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-produtos-categorias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Produtos &gt; Categorias
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Produtos &gt; Categorias">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#gerenciar-categorias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gerenciar Categorias
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-produtos-marcas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Produtos &gt; Marcas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Produtos &gt; Marcas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#gerenciar-marcas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gerenciar Marcas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-produtos-tipos-de-variacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Produtos &gt; Tipos de Variação
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-produtos-guias-de-tamanho" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Produtos &gt; Guias de Tamanho
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gestao-de-pedidos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🛒 Gestão de Pedidos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🛒 Gestão de Pedidos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-pedidos-lista-de-pedidos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Pedidos &gt; Lista de Pedidos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Pedidos &gt; Lista de Pedidos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#status-dos-pedidos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Status dos Pedidos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#detalhes-do-pedido" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Detalhes do Pedido
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#acoes-em-pedidos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ações em Pedidos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#filtros-disponiveis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Filtros Disponíveis
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-pedidos-devolucoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Pedidos &gt; Devoluções
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Pedidos &gt; Devoluções">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#gerenciar-solicitacoes-de-devolucao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gerenciar Solicitações de Devolução
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#chat-de-devolucao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chat de Devolução
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#status-de-devolucao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Status de Devolução
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-pedidos-transacoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Pedidos &gt; Transações
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gestao-de-clientes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        👥 Gestão de Clientes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="👥 Gestão de Clientes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-clientes-lista-de-clientes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Clientes &gt; Lista de Clientes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Clientes &gt; Lista de Clientes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#informacoes-do-cliente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Informações do Cliente
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#acoes-disponiveis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ações Disponíveis
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-clientes-avaliacoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Clientes &gt; Avaliações
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Clientes &gt; Avaliações">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#moderar-avaliacoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Moderar Avaliações
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#criterios-para-moderacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Critérios para Moderação
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-clientes-perguntas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Clientes &gt; Perguntas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Clientes &gt; Perguntas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#responder-perguntas-de-produtos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Responder Perguntas de Produtos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#marketing-e-promocoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 Marketing e Promoções
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🎯 Marketing e Promoções">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-cupons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Cupons
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Cupons">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#criar-cupom-de-desconto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Criar Cupom de Desconto
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-vendas-relampago" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Vendas Relâmpago
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Vendas Relâmpago">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#configurar-flash-sale" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configurar Flash Sale
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-kitscombos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Kits/Combos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Kits/Combos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#criar-kit-de-produtos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Criar Kit de Produtos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-banners" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Banners
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Banners">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#gerenciar-carrossel-da-home" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gerenciar Carrossel da Home
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-pop-ups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Pop-ups
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Pop-ups">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#criar-pop-up-promocional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Criar Pop-up Promocional
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-newsletter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Newsletter
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Newsletter">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#enviar-newsletter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enviar Newsletter
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#historico-de-envios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Histórico de Envios
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-programa-de-fidelidade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Programa de Fidelidade
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Programa de Fidelidade">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#configurar-pontos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configurar Pontos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-marketing-programa-de-indicacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Marketing &gt; Programa de Indicação
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Marketing &gt; Programa de Indicação">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#gerenciar-indicacoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gerenciar Indicações
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#comunicacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💬 Comunicação
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="💬 Comunicação">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-atendimento-chat-ao-vivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Atendimento &gt; Chat ao Vivo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Atendimento &gt; Chat ao Vivo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#atender-clientes-em-tempo-real" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Atender Clientes em Tempo Real
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#interface-do-chat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interface do Chat
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#respostas-rapidas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Respostas Rápidas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-atendimento-historico-de-chat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Atendimento &gt; Histórico de Chat
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-atendimento-respostas-do-bot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Atendimento &gt; Respostas do Bot
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Atendimento &gt; Respostas do Bot">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#configurar-chatbot-automatico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configurar Chatbot Automático
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-atendimento-respostas-rapidas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Atendimento &gt; Respostas Rápidas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#relatorios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📈 Relatórios
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📈 Relatórios">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-relatorios-visao-geral" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Relatórios &gt; Visão Geral
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Relatórios &gt; Visão Geral">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#relatorio-de-vendas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relatório de Vendas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#relatorio-de-estoque" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relatório de Estoque
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#relatorio-de-orcamentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relatório de Orçamentos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-relatorios-exportar-dados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Relatórios &gt; Exportar Dados
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-relatorios-relatorios-agendados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Relatórios &gt; Relatórios Agendados
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#configuracoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚙️ Configurações
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="⚙️ Configurações">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-dados-da-empresa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; Dados da Empresa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; Design
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; Design">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#personalizacao-visual" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Personalização Visual
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-layout" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; Layout
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; Layout">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#secoes-da-home-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Seções da Home Page
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-funcionalidades" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; Funcionalidades
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; Funcionalidades">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ativardesativar-recursos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ativar/Desativar Recursos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-pagamentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; Pagamentos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; Pagamentos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#metodos-de-pagamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Métodos de Pagamento
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#integracao-mercadopago" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integração MercadoPago
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-frete" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; Frete
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; Frete">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#opcoes-de-entrega" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Opções de Entrega
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#integracao-melhor-envio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integração Melhor Envio
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-e-mails" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; E-mails
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; E-mails">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#templates-de-e-mail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Templates de E-mail
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configuracao-smtp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configuração SMTP
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-seo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; SEO
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; SEO">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#otimizacao-para-buscadores" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Otimização para Buscadores
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-configuracoes-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Configurações &gt; APIs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Menu: Configurações &gt; APIs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#integracoes-externas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integrações Externas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#funcionalidades-avancadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 Funcionalidades Avançadas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🚀 Funcionalidades Avançadas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#afiliados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Afiliados
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Afiliados">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-afiliados-gerenciar-afiliados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Afiliados &gt; Gerenciar Afiliados
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#menu-afiliados-convites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Afiliados &gt; Convites
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#assinaturas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Assinaturas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Assinaturas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-assinaturas-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Assinaturas &gt; Dashboard
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gerenciar-assinatura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gerenciar Assinatura
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gift-cards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gift Cards
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Gift Cards">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-gift-cards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Gift Cards
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#orcamentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Orçamentos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Orçamentos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-orcamentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Orçamentos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#paginas-personalizadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Páginas Personalizadas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Páginas Personalizadas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-conteudo-paginas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Conteúdo &gt; Páginas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blog" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blog
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Blog">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-conteudo-blog" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Conteúdo &gt; Blog
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#usuarios-administrativos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Usuários Administrativos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Usuários Administrativos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#menu-usuarios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Menu: Usuários
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#notificacoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📱 Notificações
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📱 Notificações">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#centro-de-notificacoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Centro de Notificações
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configurar-alertas-por-e-mail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configurar Alertas por E-mail
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#seguranca" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔒 Segurança
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔒 Segurança">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#boas-praticas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Boas Práticas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#log-de-atividades" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Log de Atividades
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#perguntas-frequentes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ❓ Perguntas Frequentes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="❓ Perguntas Frequentes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#como-atualizar-o-estoque-em-massa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Como atualizar o estoque em massa?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#como-processar-um-reembolso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Como processar um reembolso?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#como-bloquear-um-cliente-problematico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Como bloquear um cliente problemático?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#como-criar-promocoes-por-categoria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Como criar promoções por categoria?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#suporte" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📞 Suporte
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lista-de-screenshots-necessarios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📷 Lista de Screenshots Necessários
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="manual-do-administrador-sistema-e-commerce">📋 Manual do Administrador - Sistema E-commerce</h1>
+<blockquote>
+<p>Guia completo para gerenciamento do painel administrativo</p>
+</blockquote>
+<hr />
+<!--
+## 📸 Guia de Screenshots
+
+> **Importante**: Este manual contém placeholders para imagens.
+> Substitua os caminhos abaixo pelos screenshots reais do seu sistema.
+
+Como adicionar as imagens:
+1. Tire screenshots de cada tela mencionada
+2. Salve na pasta `docs/screenshots/` com os nomes indicados
+3. Ou faça upload para o bucket de imagens e atualize os links
+---
+-->
+
+<h2 id="indice">📑 Índice</h2>
+<ol>
+<li><a href="#acesso-ao-painel">Acesso ao Painel</a></li>
+<li><a href="#dashboard">Dashboard</a></li>
+<li><a href="#gestão-de-produtos">Gestão de Produtos</a></li>
+<li><a href="#gestão-de-pedidos">Gestão de Pedidos</a></li>
+<li><a href="#gestão-de-clientes">Gestão de Clientes</a></li>
+<li><a href="#marketing-e-promoções">Marketing e Promoções</a></li>
+<li><a href="#comunicação">Comunicação</a></li>
+<li><a href="#relatórios">Relatórios</a></li>
+<li><a href="#configurações">Configurações</a></li>
+<li><a href="#funcionalidades-avançadas">Funcionalidades Avançadas</a></li>
+</ol>
+<hr />
+<h2 id="acesso-ao-painel">🔐 Acesso ao Painel</h2>
+<h3 id="login-administrativo">Login Administrativo</h3>
+<p><img alt="Tela de Login" src="screenshots/01-login.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/login -->
+
+<ul>
+<li><strong>URL de acesso</strong>: <code>/admin/login</code></li>
+<li><strong>Credenciais</strong>: E-mail e senha cadastrados com perfil de administrador</li>
+<li><strong>Segurança</strong>: O sistema desconecta automaticamente após 15 minutos de inatividade</li>
+</ul>
+<h3 id="primeiro-acesso">Primeiro Acesso</h3>
+<ol>
+<li>Acesse a URL do painel administrativo</li>
+<li>Insira suas credenciais</li>
+<li>Após o login, você terá acesso ao Dashboard principal</li>
+</ol>
+<hr />
+<h2 id="dashboard">📊 Dashboard</h2>
+<p><img alt="Dashboard Principal" src="screenshots/02-dashboard.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin -->
+
+<p>O Dashboard é a tela inicial do painel administrativo e apresenta uma visão geral do negócio.</p>
+<h3 id="metricas-principais">Métricas Principais</h3>
+<p><img alt="Cards de Métricas" src="screenshots/02a-dashboard-metricas.png" /></p>
+<!-- Substitua pelo screenshot dos cards de métricas no dashboard -->
+
+<table>
+<thead>
+<tr>
+<th>Métrica</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Vendas do Dia</strong></td>
+<td>Total de vendas realizadas hoje</td>
+</tr>
+<tr>
+<td><strong>Pedidos Pendentes</strong></td>
+<td>Pedidos aguardando processamento</td>
+</tr>
+<tr>
+<td><strong>Novos Clientes</strong></td>
+<td>Clientes cadastrados recentemente</td>
+</tr>
+<tr>
+<td><strong>Produtos em Baixa</strong></td>
+<td>Produtos com estoque baixo</td>
+</tr>
+</tbody>
+</table>
+<h3 id="graficos-disponiveis">Gráficos Disponíveis</h3>
+<p><img alt="Gráficos do Dashboard" src="screenshots/02b-dashboard-graficos.png" /></p>
+<!-- Substitua pelo screenshot dos gráficos no dashboard -->
+
+<ul>
+<li><strong>Vendas por Período</strong>: Visualize a evolução das vendas</li>
+<li><strong>Produtos Mais Vendidos</strong>: Top produtos por quantidade vendida</li>
+<li><strong>Categorias Populares</strong>: Distribuição de vendas por categoria</li>
+</ul>
+<hr />
+<h2 id="gestao-de-produtos">📦 Gestão de Produtos</h2>
+<h3 id="menu-produtos-lista-de-produtos">Menu: Produtos &gt; Lista de Produtos</h3>
+<p><img alt="Lista de Produtos" src="screenshots/03-produtos-lista.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/products -->
+
+<h4 id="listagem-de-produtos">Listagem de Produtos</h4>
+<ul>
+<li>Visualize todos os produtos cadastrados</li>
+<li>Use a <strong>busca</strong> para encontrar produtos específicos</li>
+<li><strong>Ordene</strong> por nome, preço, estoque ou data</li>
+<li><strong>Filtre</strong> por categoria, status (ativo/inativo) ou estoque</li>
+</ul>
+<h4 id="cadastrar-novo-produto">Cadastrar Novo Produto</h4>
+<p><img alt="Formulário de Produto" src="screenshots/03a-produto-formulario.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/products/new -->
+
+<ol>
+<li>Clique em <strong>"Novo Produto"</strong></li>
+<li>Preencha os campos obrigatórios:</li>
+<li><strong>Nome</strong>: Nome do produto</li>
+<li><strong>Preço</strong>: Valor de venda</li>
+<li><strong>Estoque</strong>: Quantidade disponível</li>
+<li><strong>Categoria</strong>: Selecione a categoria</li>
+<li>Campos opcionais:</li>
+<li><strong>Descrição</strong>: Detalhes do produto</li>
+<li><strong>Especificações</strong>: Informações técnicas</li>
+<li><strong>Marca</strong>: Associe a uma marca</li>
+<li><strong>Imagens</strong>: Adicione múltiplas fotos</li>
+<li><strong>Peso</strong>: Para cálculo de frete</li>
+<li><strong>Preço Original</strong>: Para mostrar desconto</li>
+</ol>
+<h4 id="variacoes-de-produto">Variações de Produto</h4>
+<p><img alt="Variações de Produto" src="screenshots/03b-produto-variacoes.png" /></p>
+<!-- Substitua pelo screenshot da aba de variações no formulário de produto -->
+
+<p>Produtos podem ter variações como tamanho, cor, etc:
+1. Na edição do produto, acesse a aba <strong>"Variações"</strong>
+2. Selecione o <strong>tipo de variação</strong> (Tamanho, Cor, etc.)
+3. Adicione os valores (P, M, G ou Azul, Vermelho, etc.)
+4. Defina <strong>estoque</strong> e <strong>preço adicional</strong> para cada variação</p>
+<h4 id="produto-digital">Produto Digital</h4>
+<p><img alt="Configuração Produto Digital" src="screenshots/03c-produto-digital.png" /></p>
+<!-- Substitua pelo screenshot das opções de produto digital -->
+
+<p>Para produtos digitais (e-books, cursos, etc.):
+1. Marque a opção <strong>"Produto Digital"</strong>
+2. Faça upload do arquivo
+3. Defina o <strong>limite de downloads</strong></p>
+<h4 id="produto-para-assinatura">Produto para Assinatura</h4>
+<p><img alt="Configuração Assinatura" src="screenshots/03d-produto-assinatura.png" /></p>
+<!-- Substitua pelo screenshot das opções de assinatura -->
+
+<p>Para produtos com recorrência:
+1. Marque <strong>"Elegível para Assinatura"</strong>
+2. Selecione as <strong>frequências</strong> disponíveis (semanal, mensal, etc.)
+3. Defina o <strong>desconto</strong> para assinantes</p>
+<h4 id="pre-venda">Pré-venda</h4>
+<p><img alt="Configuração Pré-venda" src="screenshots/03e-produto-prevenda.png" /></p>
+<!-- Substitua pelo screenshot das opções de pré-venda -->
+
+<p>Para lançamentos:
+1. Marque <strong>"Pré-venda"</strong>
+2. Defina a <strong>data de lançamento</strong>
+3. Defina o <strong>limite de reservas</strong></p>
+<hr />
+<h3 id="menu-produtos-categorias">Menu: Produtos &gt; Categorias</h3>
+<p><img alt="Lista de Categorias" src="screenshots/04-categorias.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/categories -->
+
+<h4 id="gerenciar-categorias">Gerenciar Categorias</h4>
+<ul>
+<li><strong>Criar</strong>: Nome, descrição e imagem da categoria</li>
+<li><strong>Editar</strong>: Altere informações existentes</li>
+<li><strong>Excluir</strong>: Remova categorias sem produtos</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>Atenção</strong>: Categorias com produtos associados não podem ser excluídas</p>
+</blockquote>
+<hr />
+<h3 id="menu-produtos-marcas">Menu: Produtos &gt; Marcas</h3>
+<p><img alt="Lista de Marcas" src="screenshots/05-marcas.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/brands -->
+
+<h4 id="gerenciar-marcas">Gerenciar Marcas</h4>
+<ul>
+<li><strong>Nome</strong>: Nome da marca</li>
+<li><strong>Slug</strong>: URL amigável (gerado automaticamente)</li>
+<li><strong>Logo</strong>: Imagem da marca</li>
+<li><strong>Descrição</strong>: Informações sobre a marca</li>
+<li><strong>Status</strong>: Ativa ou inativa</li>
+</ul>
+<hr />
+<h3 id="menu-produtos-tipos-de-variacao">Menu: Produtos &gt; Tipos de Variação</h3>
+<p><img alt="Tipos de Variação" src="screenshots/06-variacoes-tipos.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/variation-types -->
+
+<p>Configure os tipos de variação disponíveis no sistema:
+- <strong>Tamanho</strong>: P, M, G, GG, etc.
+- <strong>Cor</strong>: Com seletor de cores
+- <strong>Material</strong>: Algodão, Poliéster, etc.</p>
+<p>Para cada tipo, defina:
+1. <strong>Nome</strong> do tipo
+2. <strong>Valores</strong> disponíveis
+3. <strong>Tipo de exibição</strong> (texto, cor, imagem)</p>
+<hr />
+<h3 id="menu-produtos-guias-de-tamanho">Menu: Produtos &gt; Guias de Tamanho</h3>
+<p><img alt="Guias de Tamanho" src="screenshots/07-guias-tamanho.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/size-guides -->
+
+<p>Crie guias de medidas para ajudar os clientes:
+1. <strong>Nome</strong> do guia
+2. <strong>Tabela de medidas</strong> com colunas personalizáveis
+3. <strong>Instruções</strong> de como medir</p>
+<hr />
+<h2 id="gestao-de-pedidos">🛒 Gestão de Pedidos</h2>
+<h3 id="menu-pedidos-lista-de-pedidos">Menu: Pedidos &gt; Lista de Pedidos</h3>
+<p><img alt="Lista de Pedidos" src="screenshots/08-pedidos-lista.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/orders -->
+
+<h4 id="status-dos-pedidos">Status dos Pedidos</h4>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Descrição</th>
+<th>Ação Necessária</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Pendente</strong></td>
+<td>Aguardando pagamento</td>
+<td>Monitorar</td>
+</tr>
+<tr>
+<td><strong>Pago</strong></td>
+<td>Pagamento confirmado</td>
+<td>Preparar envio</td>
+</tr>
+<tr>
+<td><strong>Em Preparação</strong></td>
+<td>Sendo separado</td>
+<td>Embalar</td>
+</tr>
+<tr>
+<td><strong>Enviado</strong></td>
+<td>Despachado</td>
+<td>Adicionar código de rastreio</td>
+</tr>
+<tr>
+<td><strong>Entregue</strong></td>
+<td>Recebido pelo cliente</td>
+<td>Finalizado</td>
+</tr>
+<tr>
+<td><strong>Cancelado</strong></td>
+<td>Pedido cancelado</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<h4 id="detalhes-do-pedido">Detalhes do Pedido</h4>
+<p><img alt="Detalhes do Pedido" src="screenshots/08a-pedido-detalhe.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/orders/:id -->
+
+<h4 id="acoes-em-pedidos">Ações em Pedidos</h4>
+<ol>
+<li><strong>Visualizar</strong>: Veja todos os detalhes do pedido</li>
+<li><strong>Atualizar Status</strong>: Mude o status conforme evolução</li>
+<li><strong>Código de Rastreio</strong>: Adicione quando enviar</li>
+<li><strong>Emitir Nota Fiscal</strong>: Gere e envie por e-mail</li>
+<li><strong>Editar</strong>: Altere itens ou valores (pedidos pendentes)</li>
+</ol>
+<h4 id="filtros-disponiveis">Filtros Disponíveis</h4>
+<ul>
+<li>Por status</li>
+<li>Por período</li>
+<li>Por cliente</li>
+<li>Por valor</li>
+</ul>
+<hr />
+<h3 id="menu-pedidos-devolucoes">Menu: Pedidos &gt; Devoluções</h3>
+<p><img alt="Lista de Devoluções" src="screenshots/09-devolucoes.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/returns -->
+
+<h4 id="gerenciar-solicitacoes-de-devolucao">Gerenciar Solicitações de Devolução</h4>
+<ol>
+<li><strong>Visualize</strong> solicitações pendentes</li>
+<li><strong>Analise</strong> o motivo e fotos enviadas</li>
+<li><strong>Comunique-se</strong> com o cliente pelo chat integrado</li>
+<li><strong>Aprove ou Recuse</strong> a solicitação</li>
+<li><strong>Processe</strong> o reembolso quando aplicável</li>
+</ol>
+<h4 id="chat-de-devolucao">Chat de Devolução</h4>
+<p><img alt="Chat de Devolução" src="screenshots/09a-devolucao-chat.png" /></p>
+<!-- Substitua pelo screenshot do chat dentro da devolução -->
+
+<h4 id="status-de-devolucao">Status de Devolução</h4>
+<ul>
+<li><strong>Pendente</strong>: Aguardando análise</li>
+<li><strong>Aprovada</strong>: Devolução aceita</li>
+<li><strong>Recusada</strong>: Devolução negada</li>
+<li><strong>Produto Recebido</strong>: Item retornou ao estoque</li>
+<li><strong>Reembolsado</strong>: Valor devolvido ao cliente</li>
+</ul>
+<hr />
+<h3 id="menu-pedidos-transacoes">Menu: Pedidos &gt; Transações</h3>
+<p><img alt="Lista de Transações" src="screenshots/10-transacoes.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/transactions -->
+
+<p>Visualize todas as transações financeiras:
+- <strong>ID do Pagamento</strong>: Referência no gateway
+- <strong>Valor</strong>: Montante da transação
+- <strong>Status</strong>: Aprovado, pendente, recusado
+- <strong>Método</strong>: PIX, cartão, boleto
+- <strong>Data</strong>: Quando ocorreu</p>
+<hr />
+<h2 id="gestao-de-clientes">👥 Gestão de Clientes</h2>
+<h3 id="menu-clientes-lista-de-clientes">Menu: Clientes &gt; Lista de Clientes</h3>
+<p><img alt="Lista de Clientes" src="screenshots/11-clientes.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/customers -->
+
+<h4 id="informacoes-do-cliente">Informações do Cliente</h4>
+<ul>
+<li><strong>Dados Pessoais</strong>: Nome, e-mail, telefone</li>
+<li><strong>Endereços</strong>: Endereços cadastrados</li>
+<li><strong>Histórico de Pedidos</strong>: Todos os pedidos realizados</li>
+<li><strong>Pontos de Fidelidade</strong>: Saldo atual</li>
+</ul>
+<h4 id="acoes-disponiveis">Ações Disponíveis</h4>
+<ol>
+<li><strong>Visualizar Perfil</strong>: Detalhes completos</li>
+<li><strong>Histórico</strong>: Pedidos e interações</li>
+<li><strong>Aprovar Atacado</strong>: Converter para cliente B2B</li>
+<li><strong>Bloquear</strong>: Impedir novas compras</li>
+</ol>
+<hr />
+<h3 id="menu-clientes-avaliacoes">Menu: Clientes &gt; Avaliações</h3>
+<p><img alt="Lista de Avaliações" src="screenshots/12-avaliacoes.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/reviews -->
+
+<h4 id="moderar-avaliacoes">Moderar Avaliações</h4>
+<ul>
+<li><strong>Aprovar</strong>: Publicar avaliação na loja</li>
+<li><strong>Reprovar</strong>: Ocultar avaliação inadequada</li>
+<li><strong>Responder</strong>: Adicione resposta da loja</li>
+</ul>
+<h4 id="criterios-para-moderacao">Critérios para Moderação</h4>
+<ul>
+<li>Linguagem apropriada</li>
+<li>Relevância ao produto</li>
+<li>Veracidade da compra</li>
+</ul>
+<hr />
+<h3 id="menu-clientes-perguntas">Menu: Clientes &gt; Perguntas</h3>
+<p><img alt="Lista de Perguntas" src="screenshots/13-perguntas.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/product-questions -->
+
+<h4 id="responder-perguntas-de-produtos">Responder Perguntas de Produtos</h4>
+<ol>
+<li>Visualize perguntas pendentes</li>
+<li>Escreva a resposta</li>
+<li>Publique para aparecer na página do produto</li>
+</ol>
+<blockquote>
+<p>💡 <strong>Dica</strong>: Respostas rápidas aumentam a conversão!</p>
+</blockquote>
+<hr />
+<h2 id="marketing-e-promocoes">🎯 Marketing e Promoções</h2>
+<h3 id="menu-marketing-cupons">Menu: Marketing &gt; Cupons</h3>
+<p><img alt="Lista de Cupons" src="screenshots/14-cupons.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/coupons -->
+
+<h4 id="criar-cupom-de-desconto">Criar Cupom de Desconto</h4>
+<p><img alt="Formulário de Cupom" src="screenshots/14a-cupom-formulario.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/coupons/new -->
+
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Código</strong></td>
+<td>Código que o cliente digita</td>
+</tr>
+<tr>
+<td><strong>Tipo</strong></td>
+<td>Percentual ou valor fixo</td>
+</tr>
+<tr>
+<td><strong>Valor</strong></td>
+<td>Quantidade do desconto</td>
+</tr>
+<tr>
+<td><strong>Mínimo</strong></td>
+<td>Valor mínimo do pedido</td>
+</tr>
+<tr>
+<td><strong>Limite de Uso</strong></td>
+<td>Quantas vezes pode ser usado</td>
+</tr>
+<tr>
+<td><strong>Validade</strong></td>
+<td>Período de vigência</td>
+</tr>
+<tr>
+<td><strong>Cliente Específico</strong></td>
+<td>Opcional: apenas um cliente</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="menu-marketing-vendas-relampago">Menu: Marketing &gt; Vendas Relâmpago</h3>
+<p><img alt="Flash Sales" src="screenshots/15-flash-sales.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/flash-sales -->
+
+<h4 id="configurar-flash-sale">Configurar Flash Sale</h4>
+<ol>
+<li><strong>Selecione o produto</strong></li>
+<li>Defina o <strong>preço promocional</strong></li>
+<li>Configure <strong>data/hora de início e fim</strong></li>
+<li>Defina <strong>limite de estoque</strong> para a promoção</li>
+<li>Ative a promoção</li>
+</ol>
+<blockquote>
+<p>⏰ O sistema mostra contador regressivo automaticamente na loja</p>
+</blockquote>
+<hr />
+<h3 id="menu-marketing-kitscombos">Menu: Marketing &gt; Kits/Combos</h3>
+<p><img alt="Kits e Combos" src="screenshots/16-kits.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/bundles -->
+
+<h4 id="criar-kit-de-produtos">Criar Kit de Produtos</h4>
+<ol>
+<li><strong>Nome</strong> do kit</li>
+<li><strong>Descrição</strong> do combo</li>
+<li><strong>Selecione os produtos</strong> incluídos</li>
+<li>Defina a <strong>quantidade</strong> de cada item</li>
+<li>Configure o <strong>preço do kit</strong> (com desconto)</li>
+<li>Adicione <strong>imagem</strong> do combo</li>
+</ol>
+<hr />
+<h3 id="menu-marketing-banners">Menu: Marketing &gt; Banners</h3>
+<p><img alt="Gerenciar Banners" src="screenshots/17-banners.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/banners -->
+
+<h4 id="gerenciar-carrossel-da-home">Gerenciar Carrossel da Home</h4>
+<p><img alt="Formulário de Banner" src="screenshots/17a-banner-formulario.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/banners/new -->
+
+<ol>
+<li><strong>Título</strong>: Texto principal</li>
+<li><strong>Subtítulo</strong>: Texto secundário</li>
+<li><strong>Imagem</strong>: Foto do banner (1920x600 recomendado)</li>
+<li><strong>Link</strong>: Para onde direciona ao clicar</li>
+<li><strong>Ordem</strong>: Posição no carrossel</li>
+<li><strong>Status</strong>: Ativo ou inativo</li>
+</ol>
+<hr />
+<h3 id="menu-marketing-pop-ups">Menu: Marketing &gt; Pop-ups</h3>
+<p><img alt="Lista de Pop-ups" src="screenshots/18-popups.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/popups -->
+
+<h4 id="criar-pop-up-promocional">Criar Pop-up Promocional</h4>
+<p><img alt="Formulário de Pop-up" src="screenshots/18a-popup-formulario.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/popups/new -->
+
+<table>
+<thead>
+<tr>
+<th>Configuração</th>
+<th>Opções</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Gatilho</strong></td>
+<td>Ao entrar, ao sair, após X segundos</td>
+</tr>
+<tr>
+<td><strong>Páginas</strong></td>
+<td>Todas, específicas, home</td>
+</tr>
+<tr>
+<td><strong>Período</strong></td>
+<td>Data de início e fim</td>
+</tr>
+<tr>
+<td><strong>Frequência</strong></td>
+<td>Uma vez por sessão, sempre</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="menu-marketing-newsletter">Menu: Marketing &gt; Newsletter</h3>
+<p><img alt="Newsletter" src="screenshots/19-newsletter.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/newsletter -->
+
+<h4 id="enviar-newsletter">Enviar Newsletter</h4>
+<ol>
+<li>Escreva o <strong>assunto</strong> do e-mail</li>
+<li>Crie o <strong>conteúdo</strong> no editor visual</li>
+<li><strong>Visualize</strong> antes de enviar</li>
+<li><strong>Envie</strong> para todos os inscritos</li>
+</ol>
+<h4 id="historico-de-envios">Histórico de Envios</h4>
+<ul>
+<li>Data de envio</li>
+<li>Quantidade de destinatários</li>
+<li>Taxa de entrega</li>
+</ul>
+<hr />
+<h3 id="menu-marketing-programa-de-fidelidade">Menu: Marketing &gt; Programa de Fidelidade</h3>
+<p><img alt="Programa de Fidelidade" src="screenshots/20-fidelidade.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/loyalty -->
+
+<h4 id="configurar-pontos">Configurar Pontos</h4>
+<table>
+<thead>
+<tr>
+<th>Configuração</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Pontos por R$</strong></td>
+<td>Quantos pontos a cada real gasto</td>
+</tr>
+<tr>
+<td><strong>Valor do Ponto</strong></td>
+<td>Quanto vale cada ponto em desconto</td>
+</tr>
+<tr>
+<td><strong>Mínimo para Resgate</strong></td>
+<td>Pontos mínimos para usar</td>
+</tr>
+<tr>
+<td><strong>Bônus de Boas-Vindas</strong></td>
+<td>Pontos ao se cadastrar</td>
+</tr>
+<tr>
+<td><strong>Bônus de Aniversário</strong></td>
+<td>Pontos no aniversário</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="menu-marketing-programa-de-indicacao">Menu: Marketing &gt; Programa de Indicação</h3>
+<p><img alt="Programa de Indicação" src="screenshots/21-indicacao.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/referral -->
+
+<h4 id="gerenciar-indicacoes">Gerenciar Indicações</h4>
+<ul>
+<li>Visualize códigos de indicação ativos</li>
+<li>Acompanhe indicações realizadas</li>
+<li>Configure valor do bônus por indicação</li>
+</ul>
+<hr />
+<h2 id="comunicacao">💬 Comunicação</h2>
+<h3 id="menu-atendimento-chat-ao-vivo">Menu: Atendimento &gt; Chat ao Vivo</h3>
+<p><img alt="Chat ao Vivo" src="screenshots/22-chat.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/chat -->
+
+<h4 id="atender-clientes-em-tempo-real">Atender Clientes em Tempo Real</h4>
+<ol>
+<li>Veja conversas <strong>ativas</strong> e <strong>pendentes</strong></li>
+<li><strong>Assuma</strong> uma conversa para atender</li>
+<li>Use <strong>respostas rápidas</strong> para agilizar</li>
+<li><strong>Encerre</strong> quando o atendimento finalizar</li>
+</ol>
+<h4 id="interface-do-chat">Interface do Chat</h4>
+<p><img alt="Interface de Atendimento" src="screenshots/22a-chat-conversa.png" /></p>
+<!-- Substitua pelo screenshot de uma conversa aberta -->
+
+<h4 id="respostas-rapidas">Respostas Rápidas</h4>
+<p>Configure respostas pré-definidas:
+- Saudações
+- Informações de entrega
+- Políticas da loja
+- Despedidas</p>
+<hr />
+<h3 id="menu-atendimento-historico-de-chat">Menu: Atendimento &gt; Histórico de Chat</h3>
+<p><img alt="Histórico de Chat" src="screenshots/23-chat-historico.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/chat-history -->
+
+<p>Acesse conversas anteriores para:
+- Consultar atendimentos passados
+- Verificar promessas feitas
+- Analisar qualidade do atendimento</p>
+<hr />
+<h3 id="menu-atendimento-respostas-do-bot">Menu: Atendimento &gt; Respostas do Bot</h3>
+<p><img alt="Respostas do Bot" src="screenshots/24-bot.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/bot-responses -->
+
+<h4 id="configurar-chatbot-automatico">Configurar Chatbot Automático</h4>
+<ol>
+<li>Defina <strong>palavras-chave</strong> que ativam a resposta</li>
+<li>Escreva a <strong>resposta automática</strong></li>
+<li>Configure a <strong>prioridade</strong> (qual resposta tem preferência)</li>
+<li><strong>Ative</strong> ou desative cada resposta</li>
+</ol>
+<hr />
+<h3 id="menu-atendimento-respostas-rapidas">Menu: Atendimento &gt; Respostas Rápidas</h3>
+<p><img alt="Respostas Rápidas" src="screenshots/25-respostas-rapidas.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/quick-replies -->
+
+<p>Crie atalhos para mensagens frequentes:
+- <strong>Título</strong>: Nome da resposta
+- <strong>Atalho</strong>: Código rápido (ex: /frete)
+- <strong>Conteúdo</strong>: Texto completo da mensagem
+- <strong>Categoria</strong>: Para organização</p>
+<hr />
+<h2 id="relatorios">📈 Relatórios</h2>
+<h3 id="menu-relatorios-visao-geral">Menu: Relatórios &gt; Visão Geral</h3>
+<p><img alt="Relatórios" src="screenshots/26-relatorios.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/reports -->
+
+<h4 id="relatorio-de-vendas">Relatório de Vendas</h4>
+<p><img alt="Gráfico de Vendas" src="screenshots/26a-relatorio-vendas.png" /></p>
+<!-- Substitua pelo screenshot do gráfico de vendas -->
+
+<ul>
+<li><strong>Por período</strong>: Diário, semanal, mensal</li>
+<li><strong>Por categoria</strong>: Performance por segmento</li>
+<li><strong>Por produto</strong>: Itens mais vendidos</li>
+<li><strong>Por cliente</strong>: Maiores compradores</li>
+</ul>
+<h4 id="relatorio-de-estoque">Relatório de Estoque</h4>
+<p><img alt="Relatório de Estoque" src="screenshots/26b-relatorio-estoque.png" /></p>
+<!-- Substitua pelo screenshot do relatório de estoque -->
+
+<ul>
+<li>Produtos com <strong>estoque baixo</strong></li>
+<li><strong>Evolução</strong> do estoque</li>
+<li><strong>Previsão</strong> de ruptura</li>
+</ul>
+<h4 id="relatorio-de-orcamentos">Relatório de Orçamentos</h4>
+<p><img alt="Relatório de Orçamentos" src="screenshots/26c-relatorio-orcamentos.png" /></p>
+<!-- Substitua pelo screenshot do relatório de orçamentos -->
+
+<ul>
+<li>Orçamentos <strong>enviados</strong></li>
+<li>Taxa de <strong>conversão</strong></li>
+<li>Valor médio</li>
+</ul>
+<hr />
+<h3 id="menu-relatorios-exportar-dados">Menu: Relatórios &gt; Exportar Dados</h3>
+<p><img alt="Exportar Dados" src="screenshots/27-exportar.png" /></p>
+<!-- Substitua pelo screenshot do modal de exportação -->
+
+<p>Exporte dados em diversos formatos:
+- <strong>Excel</strong> (.xlsx)
+- <strong>CSV</strong> (.csv)
+- <strong>PDF</strong> (relatórios formatados)</p>
+<p>Dados exportáveis:
+- Produtos
+- Pedidos
+- Clientes
+- Transações</p>
+<hr />
+<h3 id="menu-relatorios-relatorios-agendados">Menu: Relatórios &gt; Relatórios Agendados</h3>
+<p><img alt="Relatórios Agendados" src="screenshots/28-relatorios-agendados.png" /></p>
+<!-- Substitua pelo screenshot da seção de relatórios agendados -->
+
+<p>Configure envio automático de relatórios:
+1. Selecione o <strong>tipo de relatório</strong>
+2. Defina a <strong>frequência</strong> (diário, semanal, mensal)
+3. Escolha o <strong>horário</strong> de envio
+4. Adicione os <strong>destinatários</strong></p>
+<hr />
+<h2 id="configuracoes">⚙️ Configurações</h2>
+<h3 id="menu-configuracoes-dados-da-empresa">Menu: Configurações &gt; Dados da Empresa</h3>
+<p><img alt="Dados da Empresa" src="screenshots/29-config-empresa.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/settings/company -->
+
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nome da Loja</strong></td>
+<td>Nome exibido no site</td>
+</tr>
+<tr>
+<td><strong>CNPJ</strong></td>
+<td>Documento da empresa</td>
+</tr>
+<tr>
+<td><strong>E-mail</strong></td>
+<td>Contato principal</td>
+</tr>
+<tr>
+<td><strong>Telefone</strong></td>
+<td>Para atendimento</td>
+</tr>
+<tr>
+<td><strong>Endereço</strong></td>
+<td>Localização física</td>
+</tr>
+<tr>
+<td><strong>Redes Sociais</strong></td>
+<td>Links do Instagram, Facebook, etc.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="menu-configuracoes-design">Menu: Configurações &gt; Design</h3>
+<p><img alt="Configurações de Design" src="screenshots/30-config-design.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/settings/design -->
+
+<h4 id="personalizacao-visual">Personalização Visual</h4>
+<ul>
+<li><strong>Logo</strong>: Faça upload da logo</li>
+<li><strong>Favicon</strong>: Ícone da aba do navegador</li>
+<li><strong>Cores</strong>: </li>
+<li>Cor primária</li>
+<li>Cor secundária</li>
+<li>Cor de destaque</li>
+<li><strong>Fontes</strong>: Escolha as tipografias</li>
+</ul>
+<hr />
+<h3 id="menu-configuracoes-layout">Menu: Configurações &gt; Layout</h3>
+<p><img alt="Configurações de Layout" src="screenshots/31-config-layout.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/settings/layout -->
+
+<h4 id="secoes-da-home-page">Seções da Home Page</h4>
+<p>Ative/desative e ordene:
+- [ ] Banner/Carrossel
+- [ ] Categorias em destaque
+- [ ] Produtos em destaque
+- [ ] Vendas relâmpago
+- [ ] Kits/Combos
+- [ ] Newsletter
+- [ ] Depoimentos</p>
+<hr />
+<h3 id="menu-configuracoes-funcionalidades">Menu: Configurações &gt; Funcionalidades</h3>
+<p><img alt="Configurações de Funcionalidades" src="screenshots/32-config-funcionalidades.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/settings/features -->
+
+<h4 id="ativardesativar-recursos">Ativar/Desativar Recursos</h4>
+<table>
+<thead>
+<tr>
+<th>Recurso</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Chat ao Vivo</strong></td>
+<td>Atendimento em tempo real</td>
+</tr>
+<tr>
+<td><strong>Avaliações</strong></td>
+<td>Clientes avaliam produtos</td>
+</tr>
+<tr>
+<td><strong>Lista de Desejos</strong></td>
+<td>Salvar produtos favoritos</td>
+</tr>
+<tr>
+<td><strong>Comparador</strong></td>
+<td>Comparar produtos</td>
+</tr>
+<tr>
+<td><strong>Devoluções</strong></td>
+<td>Solicitação de devolução</td>
+</tr>
+<tr>
+<td><strong>Programa de Afiliados</strong></td>
+<td>Sistema de comissões</td>
+</tr>
+<tr>
+<td><strong>Assinaturas</strong></td>
+<td>Compras recorrentes</td>
+</tr>
+<tr>
+<td><strong>Verificação de Idade</strong></td>
+<td>Para produtos restritos</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="menu-configuracoes-pagamentos">Menu: Configurações &gt; Pagamentos</h3>
+<p><img alt="Configurações de Pagamento" src="screenshots/33-config-pagamentos.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/settings/payments -->
+
+<h4 id="metodos-de-pagamento">Métodos de Pagamento</h4>
+<p>Configure os métodos aceitos:
+- <strong>PIX</strong>: Desconto configurável
+- <strong>Cartão de Crédito</strong>: Parcelamento
+- <strong>Boleto</strong>: Prazo de vencimento</p>
+<h4 id="integracao-mercadopago">Integração MercadoPago</h4>
+<ol>
+<li>Obtenha as credenciais no MercadoPago</li>
+<li>Configure <strong>Access Token</strong></li>
+<li>Ative os métodos desejados</li>
+</ol>
+<hr />
+<h3 id="menu-configuracoes-frete">Menu: Configurações &gt; Frete</h3>
+<p><img alt="Configurações de Frete" src="screenshots/34-config-frete.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/settings/shipping -->
+
+<h4 id="opcoes-de-entrega">Opções de Entrega</h4>
+<ol>
+<li><strong>Frete Grátis</strong>: Valor mínimo para frete grátis</li>
+<li><strong>Retirada</strong>: Permitir retirada na loja</li>
+<li><strong>Tabela de Frete</strong>: Configure por região</li>
+</ol>
+<h4 id="integracao-melhor-envio">Integração Melhor Envio</h4>
+<ol>
+<li>Configure o <strong>token</strong> da API</li>
+<li>Defina o <strong>CEP de origem</strong></li>
+<li>Selecione as <strong>transportadoras</strong></li>
+</ol>
+<hr />
+<h3 id="menu-configuracoes-e-mails">Menu: Configurações &gt; E-mails</h3>
+<p><img alt="Configurações de E-mail" src="screenshots/35-config-emails.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/settings/email -->
+
+<h4 id="templates-de-e-mail">Templates de E-mail</h4>
+<p><img alt="Templates de E-mail" src="screenshots/35a-email-templates.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/email-templates -->
+
+<p>Personalize os e-mails automáticos:
+- <strong>Novo Pedido</strong>: Confirmação de compra
+- <strong>Pagamento Aprovado</strong>: Confirmação de pagamento
+- <strong>Pedido Enviado</strong>: Notificação de envio
+- <strong>Pedido Entregue</strong>: Confirmação de entrega
+- <strong>Carrinho Abandonado</strong>: Lembrete de compra</p>
+<h4 id="configuracao-smtp">Configuração SMTP</h4>
+<p>Para envio de e-mails, configure:
+- <strong>Host SMTP</strong>
+- <strong>Porta</strong>
+- <strong>Usuário e Senha</strong>
+- <strong>E-mail remetente</strong></p>
+<hr />
+<h3 id="menu-configuracoes-seo">Menu: Configurações &gt; SEO</h3>
+<p><img alt="Configurações de SEO" src="screenshots/36-config-seo.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/settings/seo -->
+
+<h4 id="otimizacao-para-buscadores">Otimização para Buscadores</h4>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Título</strong></td>
+<td>Título da página inicial</td>
+</tr>
+<tr>
+<td><strong>Descrição</strong></td>
+<td>Meta description</td>
+</tr>
+<tr>
+<td><strong>Palavras-chave</strong></td>
+<td>Tags principais</td>
+</tr>
+<tr>
+<td><strong>OG Image</strong></td>
+<td>Imagem para compartilhamento</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="menu-configuracoes-apis">Menu: Configurações &gt; APIs</h3>
+<p><img alt="Configurações de API" src="screenshots/37-config-api.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/settings/api -->
+
+<h4 id="integracoes-externas">Integrações Externas</h4>
+<p>Configure APIs de terceiros:
+- <strong>Google Analytics</strong>: ID de rastreamento
+- <strong>Facebook Pixel</strong>: ID do pixel
+- <strong>WhatsApp</strong>: Número para contato</p>
+<hr />
+<h2 id="funcionalidades-avancadas">🚀 Funcionalidades Avançadas</h2>
+<h3 id="afiliados">Afiliados</h3>
+<h4 id="menu-afiliados-gerenciar-afiliados">Menu: Afiliados &gt; Gerenciar Afiliados</h4>
+<p><img alt="Gerenciar Afiliados" src="screenshots/38-afiliados.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/affiliates -->
+
+<ul>
+<li>Visualize afiliados cadastrados</li>
+<li>Aprove ou recuse solicitações</li>
+<li>Acompanhe comissões</li>
+<li>Processe pagamentos</li>
+</ul>
+<h4 id="menu-afiliados-convites">Menu: Afiliados &gt; Convites</h4>
+<p><img alt="Convites de Afiliados" src="screenshots/38a-afiliados-convites.png" /></p>
+<!-- Substitua pelo screenshot da aba de convites -->
+
+<p>Gere links de convite para novos afiliados:
+1. Defina a <strong>comissão</strong> do afiliado
+2. Gere o <strong>link de convite</strong>
+3. Envie para o parceiro</p>
+<hr />
+<h3 id="assinaturas">Assinaturas</h3>
+<h4 id="menu-assinaturas-dashboard">Menu: Assinaturas &gt; Dashboard</h4>
+<p><img alt="Dashboard de Assinaturas" src="screenshots/39-assinaturas.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/subscriptions -->
+
+<ul>
+<li><strong>MRR</strong> (Receita Mensal Recorrente)</li>
+<li>Assinaturas <strong>ativas</strong></li>
+<li><strong>Churn</strong> (cancelamentos)</li>
+<li>Próximas <strong>renovações</strong></li>
+</ul>
+<h4 id="gerenciar-assinatura">Gerenciar Assinatura</h4>
+<ul>
+<li>Pausar assinatura</li>
+<li>Alterar frequência</li>
+<li>Cancelar assinatura</li>
+</ul>
+<hr />
+<h3 id="gift-cards">Gift Cards</h3>
+<h4 id="menu-gift-cards">Menu: Gift Cards</h4>
+<p><img alt="Gift Cards" src="screenshots/40-gift-cards.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/gift-cards -->
+
+<ul>
+<li><strong>Criar</strong> novos cartões-presente</li>
+<li>Definir <strong>valor</strong> e <strong>validade</strong></li>
+<li>Acompanhar <strong>saldo</strong> utilizado</li>
+<li><strong>Desativar</strong> cartões</li>
+</ul>
+<hr />
+<h3 id="orcamentos">Orçamentos</h3>
+<h4 id="menu-orcamentos">Menu: Orçamentos</h4>
+<p><img alt="Lista de Orçamentos" src="screenshots/41-orcamentos.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/quotes -->
+
+<p>Crie orçamentos personalizados:</p>
+<p><img alt="Formulário de Orçamento" src="screenshots/41a-orcamento-formulario.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/quotes/new -->
+
+<ol>
+<li>Selecione o <strong>cliente</strong></li>
+<li>Adicione <strong>produtos</strong> e quantidades</li>
+<li>Aplique <strong>descontos</strong> se necessário</li>
+<li>Defina <strong>validade</strong> do orçamento</li>
+<li><strong>Envie</strong> por e-mail</li>
+</ol>
+<p>O cliente pode aprovar online e converter em pedido.</p>
+<hr />
+<h3 id="paginas-personalizadas">Páginas Personalizadas</h3>
+<h4 id="menu-conteudo-paginas">Menu: Conteúdo &gt; Páginas</h4>
+<p><img alt="Lista de Páginas" src="screenshots/42-paginas.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/pages -->
+
+<p>Crie páginas institucionais:
+- Sobre Nós
+- Política de Privacidade
+- Termos de Uso
+- Trocas e Devoluções</p>
+<p><img alt="Editor de Página" src="screenshots/42a-pagina-editor.png" /></p>
+<!-- Substitua pelo screenshot do editor de página -->
+
+<p>Use o <strong>editor visual</strong> para formatar o conteúdo.</p>
+<hr />
+<h3 id="blog">Blog</h3>
+<h4 id="menu-conteudo-blog">Menu: Conteúdo &gt; Blog</h4>
+<p><img alt="Lista de Posts" src="screenshots/43-blog.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/blog -->
+
+<p>Publique artigos para SEO e engajamento:</p>
+<p><img alt="Editor de Post" src="screenshots/43a-blog-editor.png" /></p>
+<!-- Substitua pelo screenshot do editor de post -->
+
+<ol>
+<li><strong>Título</strong> do post</li>
+<li><strong>Categoria</strong> do blog</li>
+<li><strong>Conteúdo</strong> com editor rich text</li>
+<li><strong>Imagem</strong> de destaque</li>
+<li><strong>SEO</strong>: Título e descrição para buscadores</li>
+</ol>
+<hr />
+<h3 id="usuarios-administrativos">Usuários Administrativos</h3>
+<h4 id="menu-usuarios">Menu: Usuários</h4>
+<p><img alt="Lista de Usuários" src="screenshots/44-usuarios.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/users -->
+
+<p>Gerencie quem tem acesso ao painel:
+- <strong>Adicionar</strong> novos administradores
+- Definir <strong>permissões</strong>
+- <strong>Desativar</strong> acessos</p>
+<hr />
+<h2 id="notificacoes">📱 Notificações</h2>
+<h3 id="centro-de-notificacoes">Centro de Notificações</h3>
+<p><img alt="Centro de Notificações" src="screenshots/45-notificacoes.png" /></p>
+<!-- Substitua pelo screenshot do dropdown de notificações -->
+
+<p>O ícone de sino no topo mostra alertas de:
+- 🛒 Novos pedidos
+- 💬 Novas mensagens no chat
+- ⭐ Novas avaliações
+- ❓ Novas perguntas
+- 🔄 Solicitações de devolução
+- 📋 Novos orçamentos</p>
+<h3 id="configurar-alertas-por-e-mail">Configurar Alertas por E-mail</h3>
+<p>Em Configurações &gt; E-mails, ative notificações para:
+- Novos pedidos
+- Estoque baixo
+- Novas mensagens</p>
+<hr />
+<h2 id="seguranca">🔒 Segurança</h2>
+<h3 id="boas-praticas">Boas Práticas</h3>
+<ol>
+<li><strong>Senhas fortes</strong>: Mínimo 8 caracteres, letras e números</li>
+<li><strong>Não compartilhe</strong>: Cada admin deve ter seu próprio acesso</li>
+<li><strong>Logout</strong>: Sempre saia ao terminar</li>
+<li><strong>Inatividade</strong>: Sistema desconecta após 15 minutos</li>
+</ol>
+<h3 id="log-de-atividades">Log de Atividades</h3>
+<p><img alt="Log de Atividades" src="screenshots/46-log-atividades.png" /></p>
+<!-- Substitua pelo screenshot da tela /admin/activity-log -->
+
+<p>Menu: <strong>Log de Atividades</strong>
+- Todas as ações são registradas
+- Quem fez, o quê e quando
+- Útil para auditoria</p>
+<hr />
+<h2 id="perguntas-frequentes">❓ Perguntas Frequentes</h2>
+<h3 id="como-atualizar-o-estoque-em-massa">Como atualizar o estoque em massa?</h3>
+<p>Use a função de <strong>Importar/Exportar</strong> em Relatórios &gt; Exportar Dados.</p>
+<h3 id="como-processar-um-reembolso">Como processar um reembolso?</h3>
+<p>Em Pedidos &gt; Devoluções, aprove a devolução e processe o reembolso pelo gateway de pagamento.</p>
+<h3 id="como-bloquear-um-cliente-problematico">Como bloquear um cliente problemático?</h3>
+<p>Em Clientes, localize o cliente e use a opção de bloquear.</p>
+<h3 id="como-criar-promocoes-por-categoria">Como criar promoções por categoria?</h3>
+<p>Crie um cupom em Marketing &gt; Cupons e restrinja para produtos específicos.</p>
+<hr />
+<h2 id="suporte">📞 Suporte</h2>
+<p>Em caso de dúvidas técnicas ou problemas:
+1. Consulte este manual
+2. Verifique o Log de Atividades para erros
+3. Entre em contato com o suporte técnico</p>
+<hr />
+<h2 id="lista-de-screenshots-necessarios">📷 Lista de Screenshots Necessários</h2>
+<p>Para completar este manual, tire screenshots das seguintes telas e salve com os nomes indicados:</p>
+<table>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th>Tela/Rota</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>01-login.png</code></td>
+<td><code>/admin/login</code></td>
+</tr>
+<tr>
+<td><code>02-dashboard.png</code></td>
+<td><code>/admin</code></td>
+</tr>
+<tr>
+<td><code>02a-dashboard-metricas.png</code></td>
+<td>Cards de métricas no dashboard</td>
+</tr>
+<tr>
+<td><code>02b-dashboard-graficos.png</code></td>
+<td>Gráficos no dashboard</td>
+</tr>
+<tr>
+<td><code>03-produtos-lista.png</code></td>
+<td><code>/admin/products</code></td>
+</tr>
+<tr>
+<td><code>03a-produto-formulario.png</code></td>
+<td><code>/admin/products/new</code></td>
+</tr>
+<tr>
+<td><code>03b-produto-variacoes.png</code></td>
+<td>Aba variações no formulário</td>
+</tr>
+<tr>
+<td><code>03c-produto-digital.png</code></td>
+<td>Opções de produto digital</td>
+</tr>
+<tr>
+<td><code>03d-produto-assinatura.png</code></td>
+<td>Opções de assinatura</td>
+</tr>
+<tr>
+<td><code>03e-produto-prevenda.png</code></td>
+<td>Opções de pré-venda</td>
+</tr>
+<tr>
+<td><code>04-categorias.png</code></td>
+<td><code>/admin/categories</code></td>
+</tr>
+<tr>
+<td><code>05-marcas.png</code></td>
+<td><code>/admin/brands</code></td>
+</tr>
+<tr>
+<td><code>06-variacoes-tipos.png</code></td>
+<td><code>/admin/variation-types</code></td>
+</tr>
+<tr>
+<td><code>07-guias-tamanho.png</code></td>
+<td><code>/admin/size-guides</code></td>
+</tr>
+<tr>
+<td><code>08-pedidos-lista.png</code></td>
+<td><code>/admin/orders</code></td>
+</tr>
+<tr>
+<td><code>08a-pedido-detalhe.png</code></td>
+<td><code>/admin/orders/:id</code></td>
+</tr>
+<tr>
+<td><code>09-devolucoes.png</code></td>
+<td><code>/admin/returns</code></td>
+</tr>
+<tr>
+<td><code>09a-devolucao-chat.png</code></td>
+<td>Chat da devolução</td>
+</tr>
+<tr>
+<td><code>10-transacoes.png</code></td>
+<td><code>/admin/transactions</code></td>
+</tr>
+<tr>
+<td><code>11-clientes.png</code></td>
+<td><code>/admin/customers</code></td>
+</tr>
+<tr>
+<td><code>12-avaliacoes.png</code></td>
+<td><code>/admin/reviews</code></td>
+</tr>
+<tr>
+<td><code>13-perguntas.png</code></td>
+<td><code>/admin/product-questions</code></td>
+</tr>
+<tr>
+<td><code>14-cupons.png</code></td>
+<td><code>/admin/coupons</code></td>
+</tr>
+<tr>
+<td><code>14a-cupom-formulario.png</code></td>
+<td><code>/admin/coupons/new</code></td>
+</tr>
+<tr>
+<td><code>15-flash-sales.png</code></td>
+<td><code>/admin/flash-sales</code></td>
+</tr>
+<tr>
+<td><code>16-kits.png</code></td>
+<td><code>/admin/bundles</code></td>
+</tr>
+<tr>
+<td><code>17-banners.png</code></td>
+<td><code>/admin/banners</code></td>
+</tr>
+<tr>
+<td><code>17a-banner-formulario.png</code></td>
+<td><code>/admin/banners/new</code></td>
+</tr>
+<tr>
+<td><code>18-popups.png</code></td>
+<td><code>/admin/popups</code></td>
+</tr>
+<tr>
+<td><code>18a-popup-formulario.png</code></td>
+<td><code>/admin/popups/new</code></td>
+</tr>
+<tr>
+<td><code>19-newsletter.png</code></td>
+<td><code>/admin/newsletter</code></td>
+</tr>
+<tr>
+<td><code>20-fidelidade.png</code></td>
+<td><code>/admin/loyalty</code></td>
+</tr>
+<tr>
+<td><code>21-indicacao.png</code></td>
+<td><code>/admin/referral</code></td>
+</tr>
+<tr>
+<td><code>22-chat.png</code></td>
+<td><code>/admin/chat</code></td>
+</tr>
+<tr>
+<td><code>22a-chat-conversa.png</code></td>
+<td>Conversa aberta</td>
+</tr>
+<tr>
+<td><code>23-chat-historico.png</code></td>
+<td><code>/admin/chat-history</code></td>
+</tr>
+<tr>
+<td><code>24-bot.png</code></td>
+<td><code>/admin/bot-responses</code></td>
+</tr>
+<tr>
+<td><code>25-respostas-rapidas.png</code></td>
+<td><code>/admin/quick-replies</code></td>
+</tr>
+<tr>
+<td><code>26-relatorios.png</code></td>
+<td><code>/admin/reports</code></td>
+</tr>
+<tr>
+<td><code>26a-relatorio-vendas.png</code></td>
+<td>Gráfico de vendas</td>
+</tr>
+<tr>
+<td><code>26b-relatorio-estoque.png</code></td>
+<td>Relatório de estoque</td>
+</tr>
+<tr>
+<td><code>26c-relatorio-orcamentos.png</code></td>
+<td>Relatório de orçamentos</td>
+</tr>
+<tr>
+<td><code>27-exportar.png</code></td>
+<td>Modal de exportação</td>
+</tr>
+<tr>
+<td><code>28-relatorios-agendados.png</code></td>
+<td>Relatórios agendados</td>
+</tr>
+<tr>
+<td><code>29-config-empresa.png</code></td>
+<td><code>/admin/settings/company</code></td>
+</tr>
+<tr>
+<td><code>30-config-design.png</code></td>
+<td><code>/admin/settings/design</code></td>
+</tr>
+<tr>
+<td><code>31-config-layout.png</code></td>
+<td><code>/admin/settings/layout</code></td>
+</tr>
+<tr>
+<td><code>32-config-funcionalidades.png</code></td>
+<td><code>/admin/settings/features</code></td>
+</tr>
+<tr>
+<td><code>33-config-pagamentos.png</code></td>
+<td><code>/admin/settings/payments</code></td>
+</tr>
+<tr>
+<td><code>34-config-frete.png</code></td>
+<td><code>/admin/settings/shipping</code></td>
+</tr>
+<tr>
+<td><code>35-config-emails.png</code></td>
+<td><code>/admin/settings/email</code></td>
+</tr>
+<tr>
+<td><code>35a-email-templates.png</code></td>
+<td><code>/admin/email-templates</code></td>
+</tr>
+<tr>
+<td><code>36-config-seo.png</code></td>
+<td><code>/admin/settings/seo</code></td>
+</tr>
+<tr>
+<td><code>37-config-api.png</code></td>
+<td><code>/admin/settings/api</code></td>
+</tr>
+<tr>
+<td><code>38-afiliados.png</code></td>
+<td><code>/admin/affiliates</code></td>
+</tr>
+<tr>
+<td><code>38a-afiliados-convites.png</code></td>
+<td>Aba de convites</td>
+</tr>
+<tr>
+<td><code>39-assinaturas.png</code></td>
+<td><code>/admin/subscriptions</code></td>
+</tr>
+<tr>
+<td><code>40-gift-cards.png</code></td>
+<td><code>/admin/gift-cards</code></td>
+</tr>
+<tr>
+<td><code>41-orcamentos.png</code></td>
+<td><code>/admin/quotes</code></td>
+</tr>
+<tr>
+<td><code>41a-orcamento-formulario.png</code></td>
+<td><code>/admin/quotes/new</code></td>
+</tr>
+<tr>
+<td><code>42-paginas.png</code></td>
+<td><code>/admin/pages</code></td>
+</tr>
+<tr>
+<td><code>42a-pagina-editor.png</code></td>
+<td>Editor de página</td>
+</tr>
+<tr>
+<td><code>43-blog.png</code></td>
+<td><code>/admin/blog</code></td>
+</tr>
+<tr>
+<td><code>43a-blog-editor.png</code></td>
+<td>Editor de post</td>
+</tr>
+<tr>
+<td><code>44-usuarios.png</code></td>
+<td><code>/admin/users</code></td>
+</tr>
+<tr>
+<td><code>45-notificacoes.png</code></td>
+<td>Dropdown de notificações</td>
+</tr>
+<tr>
+<td><code>46-log-atividades.png</code></td>
+<td><code>/admin/activity-log</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Versão do Manual</strong>: 1.0<br />
+<strong>Última Atualização</strong>: Janeiro 2025</p>
+<hr />
+<blockquote>
+<p>💡 <strong>Dica Final</strong>: Explore o sistema! Muitas funcionalidades têm tooltips e ajudas contextuais que facilitam o uso.</p>
+</blockquote>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.instant", "navigation.tabs", "navigation.sections", "content.code.copy"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado para \u00e1rea de transfer\u00eancia", "clipboard.copy": "Copiar para \u00e1rea de transfer\u00eancia", "search.result.more.one": "Mais 1 nesta p\u00e1gina", "search.result.more.other": "Mais # nesta p\u00e1gina", "search.result.none": "Nenhum resultado encontrado", "search.result.one": "1 resultado encontrado", "search.result.other": "# resultados encontrados", "search.result.placeholder": "Digite para iniciar a busca", "search.result.term.missing": "Ausente", "select.version": "Selecione a vers\u00e3o"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
