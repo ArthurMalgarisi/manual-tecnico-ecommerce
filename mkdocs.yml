@@ -1,0 +1,12 @@
+site_name: Manual do Administrador - E-commerce
+theme:
+  name: material
+  language: pt
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+
+nav:
+  - Início: index.md
