@@ -1,6 +1,10 @@
 site_name: Manual do Administrador - E-commerce
+site_url: https://ArthurMalgarisi.github.io/manual-administrador/
+
 theme:
   name: material
+  logo: imagens/logo.png
+  favicon: imagens/logo.png
   language: pt
   features:
     - navigation.instant
